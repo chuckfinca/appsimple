@@ -17,3 +17,26 @@ def test_read_portfolio():
     response = client.get("/portfolio")
     assert response.status_code == 200
     assert '<h1 class="page-title">Portfolio</h1>' in response.text
+
+
+def test_mobile_privacy_links_to_odeion_policy():
+    """The generic mobile policy points Odeion users to Odeion's own policy."""
+    response = client.get("/mobile/privacy")
+    assert response.status_code == 200
+    assert 'href="/mobile/odeion/privacy"' in response.text
+
+
+def test_odeion_privacy_policy():
+    """Odeion's policy loads and names what the app sends and to whom."""
+    response = client.get("/mobile/odeion/privacy")
+    assert response.status_code == 200
+    assert "<h1>Odeion Privacy Policy</h1>" in response.text
+    for named in ["OpenRouter", "OpenAI", "RevenueCat", "Firebase", "Modal"]:
+        assert named in response.text
+    assert "Delete my data" in response.text
+    assert "support@appsimple.io" in response.text
+
+
+def test_unknown_mobile_page_is_not_found():
+    response = client.get("/mobile/odeion/terms")
+    assert response.status_code == 404

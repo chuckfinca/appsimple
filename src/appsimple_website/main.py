@@ -103,6 +103,13 @@ async def mobile_privacy(request: Request):
     return templates.TemplateResponse("mobile/privacy.html", {"request": request})
 
 
+@app.get("/mobile/odeion/privacy", response_class=HTMLResponse)
+async def odeion_privacy(request: Request):
+    return templates.TemplateResponse(
+        "mobile/odeion/privacy.html", {"request": request}
+    )
+
+
 @app.get("/explore", response_class=HTMLResponse)
 async def explore(request: Request):
     return templates.TemplateResponse("explore.html", {"request": request})
