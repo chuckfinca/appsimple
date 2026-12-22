@@ -37,6 +37,13 @@ def test_odeion_privacy_policy():
     assert "support@appsimple.io" in response.text
 
 
+def test_odeion_privacy_policy_tells_parents_what_they_can_do():
+    response = client.get("/mobile/odeion/privacy")
+    for right in ["Review", "Delete", "Refuse further collection"]:
+        assert f"<strong>{right}" in response.text
+    assert "Ask before sending pages" in response.text
+
+
 def test_unknown_mobile_page_is_not_found():
     response = client.get("/mobile/odeion/terms")
     assert response.status_code == 404

@@ -20,8 +20,8 @@
         <ul>
             <li>Opening, playing and practicing MusicXML files happens on your device. The files are not sent anywhere unless you turn on sync.</li>
             <li>We never ask for your name, email address, age or location.</li>
-            <li>There are no ads, no analytics and no tracking in the app.</li>
-            <li>When you choose <em>Transcribe</em>, the pages you photographed are sent to our server and read by an AI service from another company. We delete them about a week later. If you report a problem with a transcription, we keep its pages and score for up to 90 days to look into it.</li>
+            <li>There are no ads. We don't track how you use the app.</li>
+            <li>When you choose <em>Transcribe</em>, the pages you photographed are sent to our server and read by OpenAI's AI, through a service called OpenRouter. Our server deletes them within about a week of finishing. If you report a problem with a transcription, we keep its pages and score for up to 90 days to look into it.</li>
             <li>The app has an anonymous ID so that the transcription credit you buy, and sync if you use it, work. You can delete everything we hold from inside the app.</li>
         </ul>
     </div>
@@ -38,18 +38,18 @@
 
     <div class="policy-section">
         <h2>The anonymous ID</h2>
-        <p>When the app is first opened with an internet connection, it creates an anonymous account with Google Firebase Authentication. This is a random user ID with no name or email address attached. The app uses it to ask our server how much credit you have left (each time the app comes to the front), and when you transcribe, buy credit or sync.</p>
+        <p>When the app is first opened with an internet connection, it creates an anonymous account with Google Firebase Authentication. This is a random user ID with no name or email address attached. Firebase Authentication also logs your device's internet (IP) address and basic details of the software making the request (its user agent), which Google uses for security and to prevent abuse. Google says it keeps those IP addresses for a few weeks: see <a href="https://firebase.google.com/support/privacy">Firebase's privacy information</a>. The app uses it to ask our server how much credit you have left (each time the app comes to the front), and when you transcribe, buy credit or sync.</p>
         <p>The app also uses Firebase App Check, which uses Apple's App Attest, so that our server answers only the real Odeion app. It does not tell us who you are.</p>
     </div>
 
     <div class="policy-section">
         <h2>Transcription (optional)</h2>
-        <p>Transcription turns photographed pages of printed music into a score. Nothing is sent until you tap <em>Transcribe</em> and agree to the question the app asks the first time.</p>
+        <p>Transcription turns photographed pages of printed music into a score. No page is sent until you tap <em>Transcribe</em> and agree to the question the app asks the first time. To take that back, open <em>Account</em> and turn on <em>Ask before sending pages</em>: the app then asks again before the next scan is sent.</p>
         <ul>
-            <li><strong>What is sent:</strong> the page images, with your anonymous ID. Please photograph only the music.</li>
-            <li><strong>Who reads them:</strong> our server, hosted by Modal, sends the images through OpenRouter to an AI model made by OpenAI, which reads the music. They return the reading to our server, which makes the score and sends it back to the app.</li>
+            <li><strong>What is sent:</strong> the page images, with your anonymous ID. Please photograph only the music, not people or names.</li>
+            <li><strong>Who reads them:</strong> our server, hosted by Modal, sends the images, without your anonymous ID, through OpenRouter to OpenAI, whose AI model reads the music. They return the reading to our server, which makes the score and sends it back to the app.</li>
             <li><strong>What our server keeps:</strong> the page images (saved again without photo metadata such as location), the reading, the finished score, and a record of the job: its owner's anonymous ID, the number of pages, how long it took and what it cost; and, if you report a problem, your note and when you reported it.</li>
-            <li><strong>How long:</strong> our server deletes each job, with its images and score, about a week after the job ends. A job that never finishes is ended after a day and then deleted the same way. If you choose <em>Report a problem</em> on a transcription, we keep that job, its images, its score and any note you wrote for 90 days from the report, so we can find out what went wrong, and then delete it the same way. <em>Delete my data</em> deletes it at once.</li>
+            <li><strong>How long:</strong> our server deletes each job, with its images and score, within about a week of the job ending. Your credit history keeps a short record of it (see <em>Buying credit</em>). A job that never finishes is ended after a day and then deleted the same way. If you choose <em>Report a problem</em> on a transcription, we keep that job, its images, its score and any note you wrote for 90 days from the report, so we can find out what went wrong, and then delete it the same way. <em>Delete my data</em> deletes it at once.</li>
         </ul>
         <p>OpenRouter and OpenAI handle the images under their own policies: <a href="https://openrouter.ai/privacy">OpenRouter's privacy policy</a> and <a href="https://openai.com/policies/privacy-policy/">OpenAI's privacy policy</a>.</p>
     </div>
@@ -57,7 +57,7 @@
     <div class="policy-section">
         <h2>Buying credit</h2>
         <p>Transcription credit is an in-app purchase made through Apple. Apple takes the payment; we never see your payment details. We use RevenueCat to check purchases with Apple. RevenueCat receives your anonymous ID and Apple's record of what you bought. We have set it up not to collect device identifiers. Once your anonymous ID exists, the app connects to RevenueCat when it starts.</p>
-        <p>Our server keeps your credit balance: each purchase's transaction ID, product and price in US dollars, any refunds, and what each transcription was charged.</p>
+        <p>Our server keeps your credit balance: each purchase's transaction ID, product and price in US dollars, any refunds, and what each transcription was charged. For each transcription it also keeps the title, the number of pages, the job's ID and when it ended, so the app can show your credit history. These records stay until you delete your data, because unused credit does not expire.</p>
     </div>
 
     <div class="policy-section">
@@ -74,14 +74,14 @@
 
     <div class="policy-section">
         <h2>Crash reports</h2>
-        <p>The app contains no crash-reporting or analytics software of its own. If you have chosen to share analytics with app developers in your device's settings, Apple sends us crash reports, which do not identify you.</p>
+        <p>The app contains no crash-reporting software of its own. If you have chosen to share analytics with app developers in your device's settings, Apple sends us crash reports, which do not identify you.</p>
     </div>
 
     <div class="policy-section">
         <h2>Who receives data</h2>
         <p>Only the services that run the features above, for those features:</p>
         <ul>
-            <li><strong>Google Firebase</strong> (Authentication, App Check, Firestore): the anonymous ID, your credit balance and purchase records, and sync records. Google Cloud Storage also serves the piano sounds you download.</li>
+            <li><strong>Google Firebase</strong> (Authentication, App Check, Firestore): the anonymous ID, your device's IP address and user agent, your credit balance, purchase and transcription records, and sync records. Google Cloud Storage also serves the piano sounds you download.</li>
             <li><strong>Modal</strong>: hosts our server, which handles transcription and sync.</li>
             <li><strong>OpenRouter and OpenAI</strong>: the page images you send for transcription.</li>
             <li><strong>RevenueCat</strong>: your anonymous ID and your purchases.</li>
@@ -92,12 +92,39 @@
 
     <div class="policy-section">
         <h2>Children</h2>
-        <p>Odeion is made for families, and children use it. We do not ask anyone for a name, email address, age or other contact details, and the app shows no ads and has no analytics or tracking. The only identifier we collect is the anonymous ID, and we use it only to run the app: credit balances, purchases, transcription and sync. A parent can delete a child's data at any time with <em>Delete my data</em> in the app, or by writing to us.</p>
+        <p>Odeion is made for families, and children use it. We do not ask anyone for a name, email address, age or other contact details. The app shows no ads, and we don't track how anyone uses it.</p>
+        <p><strong>What we collect automatically:</strong> the anonymous ID, and the IP address that Firebase logs when the app signs in with it. We use the ID only to:</p>
+        <ul>
+            <li>keep the account it stands for, with its credit, purchases and refunds;</li>
+            <li>send transcriptions and scores back to the person who made them, and to nobody else;</li>
+            <li>sync scores and their settings between that person's devices, if they sign in;</li>
+            <li>keep the service secure, and limit how many pages one account can send in a day;</li>
+            <li>answer requests for support.</li>
+        </ul>
+        <p>We do not use it to contact anyone, to build a profile or to show advertising. The IP address is used for security, as described under <em>The anonymous ID</em>.</p>
+        <p><strong>What a child can choose to send:</strong> page photos, a note with a problem report, and, after signing in with Apple, scores to sync. Please help your child photograph only the music, and leave names out of notes. The services that receive each of these are listed under <em>Who receives data</em>.</p>
+        <p><strong>What a parent can do, at any time:</strong></p>
+        <ul>
+            <li><strong>Review</strong> what we hold about your child: write to <a href="mailto:support@appsimple.io">support@appsimple.io</a> from the app (<em>Account</em>, then <em>Write to support</em>), so that the email carries the support code we need to find it. The credit history is also in <em>Account</em>.</li>
+            <li><strong>Delete</strong> it: choose <em>Delete my data</em> in <em>Account</em>, or write to us with the support code.</li>
+            <li><strong>Refuse further collection:</strong> turn on <em>Ask before sending pages</em> in <em>Account</em> and don't agree when the app asks, and no more pages are sent. To stop all collection, choose <em>Delete my data</em> and then delete the app: the next time it is opened or comes to the front, it makes a new anonymous ID.</li>
+        </ul>
+    </div>
+
+    <div class="policy-section">
+        <h2>How long we keep data, and why</h2>
+        <ul>
+            <li><strong>Page photos, readings and scores of a transcription:</strong> to make the score and let the app fetch it. Deleted within about a week of the job ending.</li>
+            <li><strong>A transcription you report:</strong> to find out what went wrong. Deleted 90 days after the report.</li>
+            <li><strong>The anonymous ID, and the credit, purchase and transcription records:</strong> to honor credit that has been paid for, handle refunds and show the credit history. Kept until you delete your data.</li>
+            <li><strong>Synced scores and settings:</strong> to bring them to your other devices. Kept until you remove them or delete your data. The note of a removed score's name and time is kept until you delete your data.</li>
+            <li><strong>How many pages an account has sent each day:</strong> to enforce the daily limit. Deleted within about a week of the last page sent.</li>
+        </ul>
     </div>
 
     <div class="policy-section">
         <h2>Deleting your data</h2>
-        <p>In the app, open <em>Account</em> and choose <em>Delete my data</em>. This deletes from our server your anonymous ID, credit balance and purchase records, transcription jobs and synced scores. If you signed in with Apple, it also revokes the app's access to your Apple Account. Unused credit is lost and is not refunded. Scores on your device stay until you delete them or the app.</p>
+        <p>In the app, open <em>Account</em> and choose <em>Delete my data</em>. This deletes from our server your anonymous ID, credit balance and purchase records, transcription jobs and synced scores. The daily count of pages sent is deleted separately, within about a week of the last page sent. Google may take up to 180 days to remove the deleted ID from Firebase Authentication's backups. If you signed in with Apple, it also revokes the app's access to your Apple Account. Unused credit is lost and is not refunded. Scores on your device stay until you delete them or the app.</p>
         <p>RevenueCat and Apple keep their own records of purchases. To have RevenueCat's record deleted, or for any other request about your data, write to <a href="mailto:support@appsimple.io">support@appsimple.io</a>.</p>
     </div>
 
