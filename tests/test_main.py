@@ -31,7 +31,7 @@ def test_odeion_privacy_policy():
     response = client.get("/mobile/odeion/privacy")
     assert response.status_code == 200
     assert "<h1>Odeion Privacy Policy</h1>" in response.text
-    for named in ["OpenRouter", "OpenAI", "RevenueCat", "Firebase", "Modal"]:
+    for named in ["OpenRouter", "Anthropic", "30 days", "RevenueCat", "Firebase", "Modal"]:
         assert named in response.text
     assert "Delete my data" in response.text
     assert "support@appsimple.io" in response.text

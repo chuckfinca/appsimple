@@ -21,7 +21,7 @@
             <li>Opening, playing and practicing MusicXML files happens on your device. The files are not sent anywhere unless you turn on sync.</li>
             <li>We never ask for your name, email address, age or location.</li>
             <li>There are no ads. We don't track how you use the app.</li>
-            <li>When you choose <em>Transcribe</em>, the pages you photographed are sent to our server and read by an AI company's model, through a service called OpenRouter. The company is currently OpenAI. Our server deletes them within about a week of finishing. If you report a problem with a transcription, we keep its pages and score for up to 90 days to look into it.</li>
+            <li>When you choose <em>Transcribe</em>, the pages you photographed are sent to our server and read by an AI company's model, through a service called OpenRouter. The company is Anthropic. Our server deletes them within 30 days of finishing; Anthropic keeps them for up to 30 days, or longer if they are flagged for misuse. If you report a problem with a transcription, we keep its pages and score for up to 90 days to look into it.</li>
             <li>The app has an anonymous ID so that the transcription credit you buy, and sync if you use it, work. You can delete everything we hold from inside the app.</li>
         </ul>
     </div>
@@ -47,12 +47,13 @@
         <p>Transcription turns photographed pages of printed music into a score. No page is sent until you tap <em>Transcribe</em> and agree to the question the app asks the first time. To take that back, open <em>Account</em> and turn on <em>Ask before sending pages</em>: the app then asks again before the next scan is sent.</p>
         <ul>
             <li><strong>What is sent:</strong> the page images, with your anonymous ID. Please photograph only the music, not people or names.</li>
-            <li><strong>Who reads them:</strong> our server, hosted by Modal, sends the images, without your anonymous ID, through OpenRouter to an AI company, currently OpenAI, whose model reads the music. They return the reading to our server, which makes the score and sends it back to the app.</li>
+            <li><strong>Who reads them:</strong> our server, hosted by Modal, sends the images, without your anonymous ID, through OpenRouter to an AI company, Anthropic, whose model reads the music. They return the reading to our server, which makes the score and sends it back to the app.</li>
             <li><strong>What our server keeps:</strong> the page images (saved again without photo metadata such as location), the reading, the finished score, and a record of the job: its owner's anonymous ID, the number of pages, how long it took and what it cost; and, if you report a problem, your note and when you reported it.</li>
-            <li><strong>How long:</strong> our server deletes each job, with its images and score, within about a week of the job ending. Your credit history keeps a short record of it (see <em>Buying credit</em>). A job that never finishes is ended after a day and then deleted the same way. If you choose <em>Report a problem</em> on a transcription, we keep that job, its images, its score and any note you wrote for 90 days from the report, so we can find out what went wrong, and then delete it the same way. <em>Delete my data</em> deletes it at once.</li>
+            <li><strong>How long:</strong> our server deletes each job, with its images and score, within 30 days of the job ending. Your credit history keeps a short record of it (see <em>Buying credit</em>). A job that never finishes is ended after a day and then deleted the same way. If you choose <em>Report a problem</em> on a transcription, we keep that job, its images, its score and any note you wrote for 90 days from the report, so we can find out what went wrong, and then delete it the same way. <em>Delete my data</em> deletes it at once.</li>
         </ul>
+        <p><strong>What the AI company keeps:</strong> Anthropic keeps the page images and the reading for up to 30 days to check for misuse, then deletes them. If they are flagged as breaking its rules, it may keep them longer. Its terms do not let it train its models on them. It is not sent your anonymous ID, so <em>Delete my data</em> cannot remove its copy sooner.</p>
         <p>We may change the AI company or the service we reach it through. Before we do, we will name the new one here, and the app will ask you again before it sends pages.</p>
-        <p>OpenRouter and OpenAI handle the images under their own policies: <a href="https://openrouter.ai/privacy">OpenRouter's privacy policy</a> and <a href="https://openai.com/policies/privacy-policy/">OpenAI's privacy policy</a>.</p>
+        <p>OpenRouter and Anthropic handle the images under their own policies: <a href="https://openrouter.ai/privacy">OpenRouter's privacy policy</a> and <a href="https://www.anthropic.com/legal/privacy">Anthropic's privacy policy</a>.</p>
     </div>
 
     <div class="policy-section">
@@ -84,7 +85,7 @@
         <ul>
             <li><strong>Google Firebase</strong> (Authentication, App Check, Firestore): the anonymous ID, your device's IP address and user agent, your credit balance, purchase and transcription records, and sync records. Google Cloud Storage also serves the piano sounds you download.</li>
             <li><strong>Modal</strong>: hosts our server, which handles transcription and sync.</li>
-            <li><strong>OpenRouter, and the AI company that reads pages (currently OpenAI)</strong>: the page images you send for transcription.</li>
+            <li><strong>OpenRouter, and the AI company that reads pages (Anthropic)</strong>: the page images you send for transcription.</li>
             <li><strong>RevenueCat</strong>: your anonymous ID and your purchases.</li>
             <li><strong>Apple</strong>: the App Store purchase, Sign in with Apple, App Attest, and piano sounds you download.</li>
         </ul>
@@ -115,7 +116,7 @@
     <div class="policy-section">
         <h2>How long we keep data, and why</h2>
         <ul>
-            <li><strong>Page photos, readings and scores of a transcription:</strong> to make the score and let the app fetch it. Deleted within about a week of the job ending.</li>
+            <li><strong>Page photos, readings and scores of a transcription:</strong> to make the score and let the app fetch it, and to find and fix problems with transcription. Deleted within 30 days of the job ending.</li>
             <li><strong>A transcription you report:</strong> to find out what went wrong. Deleted 90 days after the report.</li>
             <li><strong>The anonymous ID, and the credit, purchase and transcription records:</strong> to honor credit that has been paid for, handle refunds and show the credit history. Kept until you delete your data.</li>
             <li><strong>Synced scores and settings:</strong> to bring them to your other devices. Kept until you remove them or delete your data. The note of a removed score's name and time is kept until you delete your data.</li>
