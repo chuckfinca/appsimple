@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dotto: Learn to read music</title>
+    <meta name="description" content="Sheet music that plays. Hear a piece while you follow it on the page, practice one hand at a time, and turn printed music into a score you can play. For iPhone and iPad.">
+    <meta property="og:title" content="Dotto: Learn to read music">
+    <meta property="og:description" content="Sheet music that plays, for iPhone and iPad.">
+    <meta property="og:image" content="https://appsimple.io/assets/images/dotto/icon.png">
+    <meta name="theme-color" content="#F3EBDC" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#141414" media="(prefers-color-scheme: dark)">
+    <link rel="icon" type="image/png" href="/assets/images/dotto/icon.png">
+    <link rel="apple-touch-icon" href="/assets/images/dotto/icon.png">
+    <link rel="stylesheet" href="/assets/css/pages/dotto.css">
+</head>
+{# On its own rather than on base.html: Dotto's look, and no analytics on a page families visit. #}
+<body>
+    <header class="hero">
+        <picture>
+            <source srcset="/assets/images/dotto/logo-dark.svg" media="(prefers-color-scheme: dark)">
+            <img class="logo" src="/assets/images/dotto/logo.svg" alt="" width="904" height="700">
+        </picture>
+        <h1>Dotto</h1>
+        <p class="tagline">Learn to read music.</p>
+        {% if app_store_url %}
+        <a class="store" href="{{ app_store_url }}">Download on the App Store</a>
+        {% else %}
+        <p class="store-note">Coming to iPhone and iPad.</p>
+        {% endif %}
+    </header>
+
+    <main>
+        <img class="tablet" src="/assets/images/dotto/ipad-score.webp" width="1800" height="1350"
+             alt="Für Elise on an iPad, two pages side by side, with the notes being played in red.">
+
+        <section class="point">
+            <div>
+                <h2>Follow the music as it plays</h2>
+                <p>The notes light up as you hear them, on the page and on the keys. Look away and back, and you always know where you are.</p>
+            </div>
+            <img class="phone" src="/assets/images/dotto/keys.webp" width="780" height="1695" loading="lazy"
+                 alt="A minuet on an iPhone, with the keys being played shown on a piano below the music.">
+        </section>
+
+        <section class="point">
+            <div>
+                <h2>Practice the hard part</h2>
+                <p>Play one hand and let Dotto play the other. Slow it down. Loop two bars until they’re yours.</p>
+            </div>
+            <img class="phone" src="/assets/images/dotto/loop.webp" width="780" height="1695" loading="lazy"
+                 alt="Two bars of a sonatina marked to repeat, at a slower tempo.">
+        </section>
+
+        <section class="point pair">
+            <div>
+                <h2>Bring your own sheet music</h2>
+                <p>Photograph a printed page and Dotto turns it into a score you can play. Or open a MusicXML file.</p>
+            </div>
+            <div class="phones">
+                <img class="phone" src="/assets/images/dotto/scan-page.webp" width="780" height="1695" loading="lazy" alt="A printed page of a minuet.">
+                <img class="phone" src="/assets/images/dotto/scan-score.webp" width="780" height="1695" loading="lazy" alt="The same minuet as a score, playing.">
+            </div>
+        </section>
+
+        <section class="plain">
+            <h2>Free to play</h2>
+            <p>Dotto comes with piano pieces from Bach to Debussy. Playing them, and your own files, is free and works offline. Turning photos into scores uses credit you buy in the app. No ads, and no account needed.</p>
+        </section>
+
+        <section class="plain" id="support">
+            <h2>Help</h2>
+            <details>
+                <summary>What does turning a photo into a score cost?</summary>
+                <p>It depends on how much music is on the page: a simple page uses less credit, a dense one more. If a page can’t be read, it costs nothing. Credit doesn’t expire.</p>
+            </details>
+            <details>
+                <summary>What photographs well?</summary>
+                <p>Printed music, flat, in good light, with the whole page in view. Handwritten music is hit and miss.</p>
+            </details>
+            <details>
+                <summary>I bought credit and don’t see it.</summary>
+                <p>Open the Library, tap the person at the top, and choose <em>Missing a purchase?</em></p>
+            </details>
+            <details>
+                <summary>How do I use my scores on another device?</summary>
+                <p>Sign in with Apple in the app on both devices.</p>
+            </details>
+            <details>
+                <summary>How do I delete my data?</summary>
+                <p>Open the Library, tap the person at the top, and choose <em>Delete my data</em>.</p>
+            </details>
+            <p>Anything else? Write to <a href="mailto:support@appsimple.io">support@appsimple.io</a>.</p>
+        </section>
+    </main>
+
+    <footer>
+        <a href="/mobile/odeion/privacy">Privacy policy</a>
+        <a href="/">Made by AppSimple</a>
+    </footer>
+</body>
+</html>

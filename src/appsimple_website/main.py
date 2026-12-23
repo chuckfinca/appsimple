@@ -110,6 +110,17 @@ async def odeion_privacy(request: Request):
     )
 
 
+# Set to the App Store address once Dotto is on sale; until then the page says it is coming.
+DOTTO_APP_STORE_URL = None
+
+
+@app.get("/dotto", response_class=HTMLResponse)
+async def dotto(request: Request):
+    return templates.TemplateResponse(
+        "dotto.html", {"request": request, "app_store_url": DOTTO_APP_STORE_URL}
+    )
+
+
 @app.get("/explore", response_class=HTMLResponse)
 async def explore(request: Request):
     return templates.TemplateResponse("explore.html", {"request": request})

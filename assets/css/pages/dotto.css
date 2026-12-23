@@ -1,0 +1,78 @@
+:root {
+    color-scheme: light dark;
+    --paper: #F3EBDC;
+    --ink: #141414;
+    --ink-secondary: #5C554A;
+    --accent: #B53517;
+    --edge: rgba(20, 20, 20, .14);
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --paper: #141414;
+        --ink: #F6F2EA;
+        --ink-secondary: #B5AFA3;
+        --accent: #FF7A54;
+        --edge: rgba(246, 242, 234, .2);
+    }
+}
+
+* { box-sizing: border-box; margin: 0; }
+
+body {
+    background: var(--paper);
+    color: var(--ink);
+    font: 1.1875rem/1.55 "Avenir Next", Avenir, "Nunito Sans", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2 { font-weight: 500; line-height: 1.15; text-wrap: balance; }
+h1 { font-size: clamp(3.5rem, 11vw, 6rem); letter-spacing: -.03em; }
+h2 { font-size: clamp(1.75rem, 4.5vw, 2.625rem); letter-spacing: -.015em; margin-bottom: 1rem; }
+a { color: var(--accent); }
+img { display: block; max-width: 100%; height: auto; }
+
+.hero { text-align: center; padding: clamp(3rem, 9vw, 6rem) 1.5rem clamp(2.5rem, 7vw, 4.5rem); }
+.logo { width: clamp(9rem, 26vw, 14rem); margin: 0 auto 1.25rem; }
+.tagline { font-size: clamp(1.375rem, 3.5vw, 1.75rem); margin-top: .5rem; }
+.store-note { color: var(--ink-secondary); margin-top: 1.25rem; }
+.store {
+    display: inline-block; margin-top: 1.75rem; padding: .875rem 1.75rem; border-radius: 999px;
+    background: var(--ink); color: var(--paper); text-decoration: none; font-weight: 500;
+}
+
+main { max-width: 68rem; margin: 0 auto; padding: 0 1.5rem; }
+.tablet { width: 100%; border-radius: clamp(.75rem, 2vw, 1.5rem); border: 1px solid var(--edge); }
+
+.point {
+    display: grid; grid-template-columns: 1fr 1fr; align-items: center;
+    gap: clamp(2rem, 6vw, 5rem); padding: clamp(3.5rem, 9vw, 7rem) 0 0;
+}
+.point p { max-width: 26em; color: var(--ink-secondary); }
+.phone { width: min(100%, 19rem); margin: 0 auto; border-radius: 2.25rem; border: 1px solid var(--edge); }
+.phones { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.phones .phone { border-radius: 1.75rem; }
+
+.plain { max-width: 40rem; margin: 0 auto; padding-top: clamp(4rem, 10vw, 7rem); }
+.plain p { color: var(--ink-secondary); }
+
+details { border-top: 1px solid var(--edge); }
+details:last-of-type { border-bottom: 1px solid var(--edge); margin-bottom: 1.5rem; }
+summary { padding: .9rem 0; cursor: pointer; }
+details p { padding-bottom: 1.1rem; }
+
+footer {
+    display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem 2rem;
+    padding: clamp(4rem, 9vw, 6rem) 1.5rem 3rem; font-size: 1rem;
+}
+footer a { color: var(--ink-secondary); }
+
+@media (min-width: 44rem) {
+    .point:nth-of-type(even) > :first-child { order: 2; }
+}
+
+@media (max-width: 43.99rem) {
+    .point { grid-template-columns: 1fr; }
+    .phone { width: min(78%, 19rem); }
+    .phones .phone { width: 100%; border-radius: 1.25rem; }
+}
