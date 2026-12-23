@@ -18,17 +18,18 @@
     <div class="policy-section">
         <h2>In short</h2>
         <ul>
-            <li>Opening, playing and practicing MusicXML files happens on your device. The files are not sent anywhere unless you turn on sync.</li>
+            <li>Opening, playing and practicing MusicXML files happens on your device. The files are not sent anywhere unless you sign in to sync them.</li>
             <li>We never ask for your name, email address, age or location.</li>
             <li>There are no ads. We don't track how you use the app.</li>
             <li>When you choose <em>Transcribe</em>, the pages you photographed are sent to our server and read by an AI company's model, through a service called OpenRouter. The company is Anthropic. Our server deletes them within 30 days of finishing; Anthropic keeps them for up to 30 days, or longer if they are flagged for misuse. If you report a problem with a transcription, we keep its pages and score for up to 90 days to look into it.</li>
-            <li>The app has an anonymous ID so that the transcription credit you buy, and sync if you use it, work. You can delete everything we hold from inside the app.</li>
+            <li>We keep a copy of each score made from your pages, so you don't lose it if you delete the app. It stays until you remove the score or delete your data.</li>
+            <li>The app has an anonymous ID so that the transcription credit you buy, the copies of your transcribed scores, and sync if you use it, work. You can delete everything we hold from inside the app.</li>
         </ul>
     </div>
 
     <div class="policy-section">
         <h2>What stays on your device</h2>
-        <p>The scores you open, your list of recent scores, your settings for each score (tempo, hands, loops and so on) and the pages you photograph or pick for scanning are kept in the app on your device. The camera is used only to photograph pages of music. None of this leaves your device unless you transcribe pages or turn on sync, described below. Deleting the app deletes it.</p>
+        <p>The scores you open, your list of recent scores, your settings for each score (tempo, hands, loops and so on) and the pages you photograph or pick for scanning are kept in the app on your device. The camera is used only to photograph pages of music. None of this leaves your device unless you transcribe pages or sign in to sync, described below. Deleting the app deletes what is on your device. It does not delete what our server keeps: to delete that too, choose <em>Delete my data</em> in <em>Account</em> first.</p>
     </div>
 
     <div class="policy-section">
@@ -38,7 +39,7 @@
 
     <div class="policy-section">
         <h2>The anonymous ID</h2>
-        <p>When the app is first opened with an internet connection, it creates an anonymous account with Google Firebase Authentication. This is a random user ID with no name or email address attached. Firebase Authentication also logs your device's internet (IP) address and basic details of the software making the request (its user agent), which Google uses for security and to prevent abuse. Google says it keeps those IP addresses for a few weeks: see <a href="https://firebase.google.com/support/privacy">Firebase's privacy information</a>. The app uses it to ask our server how much credit you have left (each time the app comes to the front), and when you transcribe, buy credit or sync.</p>
+        <p>When the app is first opened with an internet connection, it creates an anonymous account with Google Firebase Authentication. This is a random user ID with no name or email address attached. Firebase Authentication also logs your device's internet (IP) address and basic details of the software making the request (its user agent), which Google uses for security and to prevent abuse. Google says it keeps those IP addresses for a few weeks: see <a href="https://firebase.google.com/support/privacy">Firebase's privacy information</a>. The app uses it to ask our server how much credit you have left (each time the app comes to the front), and when you transcribe, buy credit, or the app copies or fetches scores. The ID stays in your device's secure storage (the Keychain) if you delete the app, so your credit and transcribed scores come back if you install it again on the same device.</p>
         <p>The app also uses Firebase App Check, which uses Apple's App Attest, so that our server answers only the real Odeion app. It does not tell us who you are.</p>
     </div>
 
@@ -50,6 +51,7 @@
             <li><strong>Who reads them:</strong> our server, hosted by Modal, sends the images, without your anonymous ID, through OpenRouter to an AI company, Anthropic, whose model reads the music. They return the reading to our server, which makes the score and sends it back to the app.</li>
             <li><strong>What our server keeps:</strong> the page images (saved again without photo metadata such as location), the reading, the finished score, and a record of the job: its owner's anonymous ID, the number of pages, how long it took and what it cost; and, if you report a problem, your note and when you reported it.</li>
             <li><strong>How long:</strong> our server deletes each job, with its images and score, within 30 days of the job ending. Your credit history keeps a short record of it (see <em>Buying credit</em>). A job that never finishes is ended after a day and then deleted the same way. If you choose <em>Report a problem</em> on a transcription, we keep that job, its images, its score and any note you wrote for 90 days from the report, so we can find out what went wrong, and then delete it the same way. <em>Delete my data</em> deletes it at once.</li>
+            <li><strong>A copy of the finished score:</strong> apart from the job, our server keeps a copy of each transcribed score (its MusicXML file and name) and your settings for it under your anonymous ID, whether or not you sign in. If you delete the app and install it again on the same device, they come back. The page photos are not part of this copy. It stays until you remove the score in the app or choose <em>Delete my data</em>. When you remove one, its file is deleted, and a note of its name and when it was removed is kept.</li>
         </ul>
         <p><strong>What the AI company keeps:</strong> Anthropic keeps the page images and the reading for up to 30 days to check for misuse, then deletes them. If they are flagged as breaking its rules, it may keep them longer. Its terms do not let it train its models on them. It is not sent your anonymous ID, so <em>Delete my data</em> cannot remove its copy sooner.</p>
         <p>We may change the AI company or the service we reach it through. Before we do, we will name the new one here, and the app will ask you again before it sends pages.</p>
@@ -64,7 +66,7 @@
 
     <div class="policy-section">
         <h2>Sign in with Apple and sync (optional)</h2>
-        <p>You can sign in with Apple to keep your credit and scores on all your devices. The app does not ask Apple for your name or email address. Signing in links your Apple Account to the same anonymous ID.</p>
+        <p>You can sign in with Apple to keep your credit and all your scores, imported ones too, on all your devices. The app does not ask Apple for your name or email address. Signing in links your Apple Account to the same anonymous ID.</p>
         <p>Once you are signed in, the scores you open or transcribe (their MusicXML files and names) and your settings for each are copied to our server so your other devices can get them. Page photos are not synced. A synced score stays on our server until you remove it from the app or delete your data. When you remove one, its file is deleted from our server, and a note of its name and when it was removed is kept so your other devices remove it too.</p>
     </div>
 
@@ -83,8 +85,8 @@
         <h2>Who receives data</h2>
         <p>Only the services that run the features above, for those features:</p>
         <ul>
-            <li><strong>Google Firebase</strong> (Authentication, App Check, Firestore): the anonymous ID, your device's IP address and user agent, your credit balance, purchase and transcription records, and sync records. Google Cloud Storage also serves the piano sounds you download.</li>
-            <li><strong>Modal</strong>: hosts our server, which handles transcription and sync.</li>
+            <li><strong>Google Firebase</strong> (Authentication, App Check, Firestore): the anonymous ID, your device's IP address and user agent, your credit balance, purchase and transcription records, and the list of scores we keep for you. Google Cloud Storage also serves the piano sounds you download.</li>
+            <li><strong>Modal</strong>: hosts our server, which handles transcription and keeps your copied and synced scores.</li>
             <li><strong>OpenRouter, and the AI company that reads pages (Anthropic)</strong>: the page images you send for transcription.</li>
             <li><strong>RevenueCat</strong>: your anonymous ID and your purchases.</li>
             <li><strong>Apple</strong>: the App Store purchase, Sign in with Apple, App Attest, and piano sounds you download.</li>
@@ -99,12 +101,13 @@
         <ul>
             <li>keep the account it stands for, with its credit, purchases and refunds;</li>
             <li>send transcriptions and scores back to the person who made them, and to nobody else;</li>
+            <li>keep a copy of the scores made from that person's pages, and bring them back if the app is installed again;</li>
             <li>sync scores and their settings between that person's devices, if they sign in;</li>
             <li>keep the service secure, and limit how many pages one account can send in a day;</li>
             <li>answer requests for support.</li>
         </ul>
         <p>We do not use it to contact anyone, to build a profile or to show advertising. The IP address is used for security, as described under <em>The anonymous ID</em>.</p>
-        <p><strong>What a child can choose to send:</strong> page photos, a note with a problem report, and, after signing in with Apple, scores to sync. Please help your child photograph only the music, and leave names out of notes. The services that receive each of these are listed under <em>Who receives data</em>.</p>
+        <p><strong>What a child can choose to send:</strong> page photos, a note with a problem report, and, after signing in with Apple, scores to sync. A copy of each score made from page photos is kept automatically. Please help your child photograph only the music, and leave names out of notes. The services that receive each of these are listed under <em>Who receives data</em>.</p>
         <p><strong>What a parent can do, at any time:</strong></p>
         <ul>
             <li><strong>Review</strong> what we hold about your child: write to <a href="mailto:support@appsimple.io">support@appsimple.io</a> from the app (<em>Account</em>, then <em>Write to support</em>), so that the email carries the support code we need to find it. The credit history is also in <em>Account</em>.</li>
@@ -126,7 +129,7 @@
 
     <div class="policy-section">
         <h2>Deleting your data</h2>
-        <p>In the app, open <em>Account</em> and choose <em>Delete my data</em>. This deletes from our server your anonymous ID, credit balance and purchase records, transcription jobs and synced scores. The daily count of pages sent is deleted separately, within about a week of the last page sent. Google may take up to 180 days to remove the deleted ID from Firebase Authentication's backups. If you signed in with Apple, it also revokes the app's access to your Apple Account. Unused credit is lost and is not refunded. Scores on your device stay until you delete them or the app.</p>
+        <p>In the app, open <em>Account</em> and choose <em>Delete my data</em>. This deletes from our server your anonymous ID, credit balance and purchase records, transcription jobs and the scores we keep for you. The daily count of pages sent is deleted separately, within about a week of the last page sent. Google may take up to 180 days to remove the deleted ID from Firebase Authentication's backups. If you signed in with Apple, it also revokes the app's access to your Apple Account. Unused credit is lost and is not refunded. Scores on your device stay until you delete them or the app.</p>
         <p>RevenueCat and Apple keep their own records of purchases. To have RevenueCat's record deleted, or for any other request about your data, write to <a href="mailto:support@appsimple.io">support@appsimple.io</a>.</p>
     </div>
 
