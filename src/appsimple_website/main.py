@@ -113,6 +113,12 @@ async def other_apps_privacy():
     return RedirectResponse("/privacy#other-apps", status_code=301)
 
 
+# Google Play asks for an address where people without the app can ask for deletion.
+@app.get("/dotto/delete", response_class=HTMLResponse)
+async def dotto_delete(request: Request):
+    return templates.TemplateResponse("dotto_delete.html", {"request": request})
+
+
 @app.get("/dotto/privacy")
 @app.get("/mobile/odeion/privacy")
 async def dotto_privacy():

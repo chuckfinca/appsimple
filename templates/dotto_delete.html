@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+
+{% block title %}Deleting your Dotto data - AppSimple{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="/assets/css/pages/legal.css" />
+{% endblock %}
+
+{% block content %}
+<div class="page-section">
+    <h1>Deleting your Dotto data</h1>
+    <p>For the Dotto app by AppSimple, LLC, on iPhone, iPad and Android.</p>
+
+    <div class="policy-section">
+        <h3>In the app</h3>
+        <p>Open <em>Account</em> and choose <em>Delete my data</em>. It is deleted straight away. Do this before you delete the app: deleting the app alone doesn't delete what our server keeps.</p>
+    </div>
+
+    <div class="policy-section">
+        <h3>Without the app</h3>
+        <p>Write to <a href="mailto:support@appsimple.io?subject=Delete%20my%20Dotto%20data">support@appsimple.io</a> and ask us to delete your data. So that we can find it, tell us one of these:</p>
+        <ul>
+            <li>your support code, if you have it from <em>Account</em> or an earlier email to us;</li>
+            <li>that you signed in with Google, writing from that email address;</li>
+            <li>the order number on a receipt for credit you bought.</li>
+        </ul>
+        <p>It is free, and we will answer within a month. If you never signed in and never bought credit, nothing we hold carries your name, and without the support code we can't tell which data is yours.</p>
+    </div>
+
+    <div class="policy-section">
+        <h3>What is deleted</h3>
+        <ul>
+            <li>your anonymous ID, with the name, email address and picture from your Google Account if you signed in with it;</li>
+            <li>your credit and the record of your purchases. Unused credit is lost and is not refunded;</li>
+            <li>your transcriptions, with their page photos, and the scores and settings we keep for you.</li>
+        </ul>
+    </div>
+
+    <div class="policy-section">
+        <h3>What stays, and for how long</h3>
+        <ul>
+            <li>The daily count of pages sent: about a week.</li>
+            <li>Page photos and readings at Anthropic, the AI company: up to 30 days, or longer if they are flagged for misuse.</li>
+            <li>The deleted ID in the backups of Google's Firebase: up to 180 days.</li>
+            <li>The records of purchases that Apple, Google and RevenueCat keep themselves. Ask us, and we have RevenueCat's deleted.</li>
+            <li>Scores on your device, until you delete them or the app.</li>
+        </ul>
+        <p>More is in our <a href="/privacy#dotto">privacy policy</a>.</p>
+    </div>
+</div>
+{% endblock %}

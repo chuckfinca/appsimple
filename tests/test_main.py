@@ -58,6 +58,19 @@ def test_dottos_part_names_what_the_app_sends_and_to_whom():
         assert named in text
 
 
+def test_dottos_part_covers_android():
+    text = client.get("/privacy").text
+    for named in ["Google Play", "Play Integrity", "picture of your Google Account"]:
+        assert named in text
+
+
+def test_people_without_the_app_can_ask_for_deletion():
+    assert 'href="/dotto/delete"' in client.get("/privacy").text
+    text = client.get("/dotto/delete").text
+    for named in ["Dotto", "AppSimple", "Delete my data", "mailto:support@appsimple.io", "180 days"]:
+        assert named in text
+
+
 def test_the_children_part_tells_parents_what_they_can_do():
     text = client.get("/privacy").text
     children = text[text.index('id="children"'):text.index('id="other-apps"')]
