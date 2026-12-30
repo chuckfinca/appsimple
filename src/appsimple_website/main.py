@@ -91,27 +91,32 @@ async def read_contact(request: Request):
     return templates.TemplateResponse("contact.html", {"request": request})
 
 
+@app.get("/terms", response_class=HTMLResponse)
+async def terms(request: Request):
+    return templates.TemplateResponse("terms.html", {"request": request})
+
+
+@app.get("/privacy", response_class=HTMLResponse)
+async def privacy(request: Request):
+    return templates.TemplateResponse("privacy.html", {"request": request})
+
+
 @app.get("/mobile/terms", response_class=HTMLResponse)
 async def mobile_terms(request: Request):
     logger.info("Rendering mobile/terms.html template")
     return templates.TemplateResponse("mobile/terms.html", {"request": request})
 
 
-@app.get("/mobile/privacy", response_class=HTMLResponse)
-async def mobile_privacy(request: Request):
-    logger.info("Rendering mobile/privacy.html template")
-    return templates.TemplateResponse("mobile/privacy.html", {"request": request})
+# One policy covers everything; these addresses lead to its parts. Apps and App Store pages link to them.
+@app.get("/mobile/privacy")
+async def other_apps_privacy():
+    return RedirectResponse("/privacy#other-apps", status_code=301)
 
 
-@app.get("/dotto/privacy", response_class=HTMLResponse)
-async def dotto_privacy(request: Request):
-    return templates.TemplateResponse("dotto-privacy.html", {"request": request})
-
-
-# Where the policy was first published: apps and App Store pages may still link to it.
+@app.get("/dotto/privacy")
 @app.get("/mobile/odeion/privacy")
-async def dotto_privacy_first_address():
-    return RedirectResponse("/dotto/privacy", status_code=301)
+async def dotto_privacy():
+    return RedirectResponse("/privacy#dotto", status_code=301)
 
 
 # Set to the App Store address once Dotto is on sale; until then the page says it is coming.

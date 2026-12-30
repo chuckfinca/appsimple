@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 
-{% block title %}Privacy Policy - Charles Feinn // AppSimple{% endblock %}
+{% block title %}Privacy Policy - AppSimple{% endblock %}
 
 {% block extra_css %}
 <link rel="stylesheet" href="/assets/css/pages/legal.css" />
@@ -8,28 +8,188 @@
 
 {% block content %}
 <div class="page-section">
-    <!-- Mobile app callout -->
-    <div class="mobile-callout">
-        <svg class="mobile-callout-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
-            <line x1="12" y1="18" x2="12.01" y2="18"/>
-        </svg>
-        <div class="mobile-callout-text">
-            Looking for our mobile app privacy policy? <a href="/mobile/privacy">Click here</a>.
-        </div>
-    </div>
-    
     <h1>Privacy Policy</h1>
-    
+    <p>Last updated: December 30, 2026</p>
+
     <div class="policy-section">
-        <p>This privacy policy has been compiled to better serve those who are concerned with how their 'Personally Identifiable Information' (PII) is being used by AppSimple. PII, as described in US privacy law and information security, is information that can be used on its own or with other information to identify, contact, or locate a single person, or to identify an individual in context. Please read our privacy policy carefully to get a clear understanding of how we collect, use, protect or otherwise handle your Personally Identifiable Information.</p>
+        <p>This policy covers what AppSimple, LLC ("we") makes. Each part has its own rules, because each handles data differently:</p>
+        <ul>
+            <li><a href="#dotto">Dotto</a>, our piano app</li>
+            <li><a href="#children">Children</a></li>
+            <li><a href="#other-apps">Our other apps</a></li>
+            <li><a href="#website">This website and our services</a></li>
+            <li><a href="#contact">Changes and contact</a></li>
+        </ul>
+    </div>
+
+    <h2 id="dotto">Dotto</h2>
+    <p>Dotto is a piano practice app for iPhone and iPad. This part covers the Dotto app only.</p>
+
+    <div class="policy-section">
+        <h3 id="dotto-in-short">In short</h3>
+        <ul>
+            <li>Opening, playing and practicing MusicXML files happens on your device. The files are not sent anywhere unless you sign in to sync them.</li>
+            <li>We never ask for your name, email address, age or location.</li>
+            <li>There are no ads. We don't track how you use the app.</li>
+            <li>When you choose <em>Transcribe</em>, the pages you photographed are sent to our server and read by an AI company's model, through a service called OpenRouter. The company is Anthropic. Our server deletes them within 30 days of finishing; Anthropic keeps them for up to 30 days, or longer if they are flagged for misuse. If you report a problem with a transcription, we keep its pages and score for up to 90 days to look into it.</li>
+            <li>We keep a copy of each score made from your pages, so you don't lose it if you delete the app. It stays until you remove the score or delete your data.</li>
+            <li>The app has an anonymous ID so that the transcription credit you buy, the copies of your transcribed scores, and sync if you use it, work. You can delete everything we hold from inside the app.</li>
+        </ul>
     </div>
 
     <div class="policy-section">
-        <h2>Information We Collect</h2>
+        <h3 id="dotto-what-stays-on-your-device">What stays on your device</h3>
+        <p>The scores you open, your list of recent scores, your settings for each score (tempo, hands, loops and so on) and the pages you photograph or pick for scanning are kept in the app on your device. The camera is used only to photograph pages of music. None of this leaves your device unless you transcribe pages or sign in to sync, described below. Deleting the app deletes what is on your device. It does not delete what our server keeps: to delete that too, choose <em>Delete my data</em> in <em>Account</em> first.</p>
+    </div>
+
+    <div class="policy-section">
+        <h3 id="dotto-writing-to-us">Writing to us</h3>
+        <p>If you write to us from the app, the email includes a support code (made from your anonymous ID, so we can find your credit and transcriptions), the app's version, your device's model and its iOS version. If you send us a score from the app, the score file goes with the email. You see all of it before you send, and you decide whether to send it.</p>
+    </div>
+
+    <div class="policy-section">
+        <h3 id="dotto-the-anonymous-id">The anonymous ID</h3>
+        <p>When the app is first opened with an internet connection, it creates an anonymous account with Google Firebase Authentication. This is a random user ID with no name or email address attached. Firebase Authentication also logs your device's internet (IP) address and basic details of the software making the request (its user agent), which Google uses for security and to prevent abuse. Google says it keeps those IP addresses for a few weeks: see <a href="https://firebase.google.com/support/privacy">Firebase's privacy information</a>. The app uses it to ask our server how much credit you have left (each time the app comes to the front), and when you transcribe, buy credit, or the app copies or fetches scores. The ID stays in your device's secure storage (the Keychain) if you delete the app, so your credit and transcribed scores come back if you install it again on the same device.</p>
+        <p>The app also uses Firebase App Check, which uses Apple's App Attest, so that our server answers only the real Dotto app. It does not tell us who you are.</p>
+    </div>
+
+    <div class="policy-section">
+        <h3 id="dotto-transcription-optional">Transcription (optional)</h3>
+        <p>Transcription turns photographed pages of printed music into a score. No page is sent until you tap <em>Transcribe</em> and agree to the question the app asks the first time. To take that back, open <em>Account</em> and turn on <em>Ask before sending pages</em>: the app then asks again before the next scan is sent.</p>
+        <ul>
+            <li><strong>What is sent:</strong> the page images, with your anonymous ID. Please photograph only the music, not people or names.</li>
+            <li><strong>Who reads them:</strong> our server, hosted by Modal, sends the images, without your anonymous ID, through OpenRouter to an AI company, Anthropic, whose model reads the music. They return the reading to our server, which makes the score and sends it back to the app.</li>
+            <li><strong>What our server keeps:</strong> the page images (saved again without photo metadata such as location), the reading, the finished score, and a record of the job: its owner's anonymous ID, the number of pages, how long it took and what it cost; and, if you report a problem, your note and when you reported it.</li>
+            <li><strong>How long:</strong> our server deletes each job, with its images and score, within 30 days of the job ending. Your credit history keeps a short record of it (see <em>Buying credit</em>). A job that never finishes is ended after a day and then deleted the same way. If you choose <em>Report a problem</em> on a transcription, we keep that job, its images, its score and any note you wrote for 90 days from the report, so we can find out what went wrong, and then delete it the same way. <em>Delete my data</em> deletes it at once.</li>
+            <li><strong>A copy of the finished score:</strong> apart from the job, our server keeps a copy of each transcribed score (its MusicXML file and name) and your settings for it under your anonymous ID, whether or not you sign in. If you delete the app and install it again on the same device, they come back. The page photos are not part of this copy. If you correct a note, we may compare your copy with our reading, to find what our transcription gets wrong. It stays until you remove the score in the app or choose <em>Delete my data</em>. When you remove one, its file is deleted, and a note of its name and when it was removed is kept.</li>
+        </ul>
+        <p><strong>What the AI company keeps:</strong> Anthropic keeps the page images and the reading for up to 30 days to check for misuse, then deletes them. If they are flagged as breaking its rules, it may keep them longer. Its terms do not let it train its models on them. It is not sent your anonymous ID, so <em>Delete my data</em> cannot remove its copy sooner.</p>
+        <p>We may change the AI company or the service we reach it through. Before we do, we will name the new one here, and the app will ask you again before it sends pages.</p>
+        <p>OpenRouter and Anthropic handle the images under their own policies: <a href="https://openrouter.ai/privacy">OpenRouter's privacy policy</a> and <a href="https://www.anthropic.com/legal/privacy">Anthropic's privacy policy</a>.</p>
+    </div>
+
+    <div class="policy-section">
+        <h3 id="dotto-buying-credit">Buying credit</h3>
+        <p>Transcription credit is an in-app purchase made through Apple. Apple takes the payment; we never see your payment details. We use RevenueCat to check purchases with Apple. RevenueCat receives your anonymous ID and Apple's record of what you bought. We have set it up not to collect device identifiers. Once your anonymous ID exists, the app connects to RevenueCat when it starts.</p>
+        <p>Our server keeps your credit balance: each purchase's transaction ID, product and price in US dollars, any refunds, and what each transcription was charged. For each transcription it also keeps the title, the number of pages, the job's ID and when it ended, so the app can show your credit history. These records stay until you delete your data, because unused credit does not expire.</p>
+    </div>
+
+    <div class="policy-section">
+        <h3 id="dotto-sign-in-with-apple-and-sync-optional">Sign in with Apple and sync (optional)</h3>
+        <p>You can sign in with Apple to keep your credit and all your scores, imported ones too, on all your devices. The app does not ask Apple for your name or email address. Signing in links your Apple Account to the same anonymous ID.</p>
+        <p>Once you are signed in, the scores you open or transcribe (their MusicXML files and names) and your settings for each are copied to our server so your other devices can get them. Page photos are not synced. A synced score stays on our server until you remove it from the app or delete your data. When you remove one, its file is deleted from our server, and a note of its name and when it was removed is kept so your other devices remove it too.</p>
+    </div>
+
+    <div class="policy-section">
+        <h3 id="dotto-sharing-and-piano-sounds">Sharing and piano sounds</h3>
+        <p>If you share a score, it goes only where you send it, through your device's own share sheet. We don't receive a copy.</p>
+        <p>If you choose another piano sound in Settings, the app downloads it from Apple or from Google Cloud Storage. As with any download, they see your device's internet address. The app does not send your anonymous ID with it.</p>
+    </div>
+
+    <div class="policy-section">
+        <h3 id="dotto-crash-reports">Crash reports</h3>
+        <p>The app contains no crash-reporting software of its own. If you have chosen to share analytics with app developers in your device's settings, Apple sends us crash reports, which do not identify you.</p>
+    </div>
+
+    <div class="policy-section">
+        <h3 id="dotto-who-receives-data">Who receives data</h3>
+        <p>Only the services that run the features above, for those features:</p>
+        <ul>
+            <li><strong>Google Firebase</strong> (Authentication, App Check, Firestore): the anonymous ID, your device's IP address and user agent, your credit balance, purchase and transcription records, and the list of scores we keep for you. Google Cloud Storage also serves the piano sounds you download.</li>
+            <li><strong>Modal</strong>: hosts our server, which handles transcription and keeps your copied and synced scores.</li>
+            <li><strong>OpenRouter, and the AI company that reads pages (Anthropic)</strong>: the page images you send for transcription.</li>
+            <li><strong>RevenueCat</strong>: your anonymous ID and your purchases.</li>
+            <li><strong>Apple</strong>: the App Store purchase, Sign in with Apple, App Attest, and piano sounds you download.</li>
+        </ul>
+        <p>We do not sell your data, share it for advertising, or use it to track you.</p>
+    </div>
+
+    <div class="policy-section">
+        <h3 id="dotto-how-long-we-keep-data-and-why">How long we keep data, and why</h3>
+        <ul>
+            <li><strong>Page photos, readings and scores of a transcription:</strong> to make the score and let the app fetch it, and to find and fix problems with transcription, which can include us looking at the pages. Deleted within 30 days of the job ending.</li>
+            <li><strong>A transcription you report:</strong> to find out what went wrong. Deleted 90 days after the report.</li>
+            <li><strong>The anonymous ID, and the credit, purchase and transcription records:</strong> to honor credit that has been paid for, handle refunds and show the credit history. Kept until you delete your data.</li>
+            <li><strong>Synced scores and settings:</strong> to bring them to your other devices. Kept until you remove them or delete your data. The note of a removed score's name and time is kept until you delete your data.</li>
+            <li><strong>How many pages an account has sent each day:</strong> to enforce the daily limit. Deleted within about a week of the last page sent.</li>
+        </ul>
+    </div>
+
+    <div class="policy-section">
+        <h3 id="dotto-deleting-your-data">Deleting your data</h3>
+        <p>In the app, open <em>Account</em> and choose <em>Delete my data</em>. This deletes from our server your anonymous ID, credit balance and purchase records, transcription jobs and the scores we keep for you. The daily count of pages sent is deleted separately, within about a week of the last page sent. Google may take up to 180 days to remove the deleted ID from Firebase Authentication's backups. If you signed in with Apple, it also revokes the app's access to your Apple Account. Unused credit is lost and is not refunded. Scores on your device stay until you delete them or the app.</p>
+        <p>RevenueCat and Apple keep their own records of purchases. To have RevenueCat's record deleted, or for any other request about your data, write to <a href="mailto:support@appsimple.io">support@appsimple.io</a>.</p>
+    </div>
+
+    <div class="policy-section">
+        <h3 id="dotto-if-you-are-in-the-eu-the-eea-or-the-uk">If you are in the EU, the EEA or the UK</h3>
+        <p>AppSimple, LLC decides how and why the data described in this policy is used (it is the "controller"). Our address is under <a href="#contact">Contact</a>.</p>
+        <p><strong>Our legal reasons for using data:</strong></p>
+        <ul>
+            <li><strong>To provide what you ask for (our contract with you):</strong> the anonymous ID and your credit balance, purchases, transcriptions and sync.</li>
+            <li><strong>Our legitimate interests:</strong> keeping the service secure and preventing abuse (IP addresses, App Check, the daily page limit), finding and fixing mistakes in transcriptions, answering support requests, and keeping track of what transcription costs us.</li>
+        </ul>
+        <p>You don't have to give us any page or score. Without them you can still open and practice scores on your device, but you can't transcribe or sync. We make no automated decisions about you that have legal or similarly significant effects.</p>
+        <p><strong>Your rights:</strong> you can ask us for a copy of your data, including in a form you can take to another service, and ask us to correct it, delete it or limit how we use it. You can object to any use that rests on our legitimate interests. A parent can do this for a child. <em>Delete my data</em> in <em>Account</em> deletes it straight away; for anything else, write to <a href="mailto:support@appsimple.io">support@appsimple.io</a> from the app, so that the email carries the support code we need to find your data. It is free, and we will answer within a month.</p>
+        <p><strong>Data sent to the United States:</strong> we are in the United States, and so are the main services we use, so your data is handled there. Each service explains the safeguards it uses for data from Europe: <a href="https://firebase.google.com/support/privacy">Google Firebase</a> (the EU-U.S. Data Privacy Framework and its UK Extension), <a href="https://modal.com/legal/dpa">Modal</a>, <a href="https://www.revenuecat.com/dpa">RevenueCat</a> and <a href="https://openrouter.ai/privacy">OpenRouter</a> (standard contractual clauses). Write to us if you would like to know more.</p>
+        <p><strong>Complaints:</strong> we would like the chance to put things right first, but you can complain at any time to your <a href="https://www.edpb.europa.eu/about-edpb/about-edpb/members_en">national data protection authority</a> or, in the UK, to the <a href="https://ico.org.uk/make-a-complaint/">Information Commissioner's Office</a>.</p>
+    </div>
+
+    <div class="policy-section">
+        <h3 id="dotto-security">Security</h3>
+        <p>The app talks to our server over encrypted connections (HTTPS). Our server answers only requests from the Dotto app carrying a valid anonymous ID, and shows each job and synced score only to its owner.</p>
+    </div>
+
+    <h2 id="children">Children</h2>
+    <p>Of what we make, only Dotto is meant for children too. Our other apps, this website and our services are not intended for children under 13, and we do not knowingly collect personal information from them there. If you believe we have, please <a href="#contact">write to us</a>.</p>
+
+    <div class="policy-section">
+        <h3>Children who use Dotto</h3>
+        <p>Dotto is made for families, and children use it. We do not ask anyone for a name, email address, age or other contact details. The app shows no ads, and we don't track how anyone uses it.</p>
+        <p><strong>What we collect automatically:</strong> the anonymous ID, and the IP address that Firebase logs when the app signs in with it. We use the ID only to:</p>
+        <ul>
+            <li>keep the account it stands for, with its credit, purchases and refunds;</li>
+            <li>send transcriptions and scores back to the person who made them, and to nobody else;</li>
+            <li>keep a copy of the scores made from that person's pages, and bring them back if the app is installed again;</li>
+            <li>sync scores and their settings between that person's devices, if they sign in;</li>
+            <li>find and fix mistakes in transcriptions;</li>
+            <li>keep the service secure, and limit how many pages one account can send in a day;</li>
+            <li>answer requests for support.</li>
+        </ul>
+        <p>We do not use it to contact anyone, to build a profile or to show advertising. The IP address is used for security, as described under <a href="#dotto-the-anonymous-id">The anonymous ID</a>.</p>
+        <p><strong>What a child can choose to send:</strong> page photos, a note with a problem report, and, after signing in with Apple, scores to sync. A copy of each score made from page photos is kept automatically. Please help your child photograph only the music, and leave names out of notes. The services that receive each of these are listed under <a href="#dotto-who-receives-data">Who receives data</a>.</p>
+        <p><strong>What a parent can do, at any time:</strong></p>
+        <ul>
+            <li><strong>Review</strong> what we hold about your child: write to <a href="mailto:support@appsimple.io">support@appsimple.io</a> from the app (<em>Account</em>, then <em>Write to support</em>), so that the email carries the support code we need to find it. The credit history is also in <em>Account</em>.</li>
+            <li><strong>Delete</strong> it: choose <em>Delete my data</em> in <em>Account</em>, or write to us with the support code.</li>
+            <li><strong>Refuse further collection:</strong> turn on <em>Ask before sending pages</em> in <em>Account</em> and don't agree when the app asks, and no more pages are sent. To stop all collection, choose <em>Delete my data</em> and then delete the app: the next time it is opened or comes to the front, it makes a new anonymous ID.</li>
+        </ul>
+    </div>
+
+    <h2 id="other-apps">Our other apps</h2>
+
+    <div class="policy-section">
+        <h3>What we collect, and when</h3>
+        <p>When ordering or registering in our apps, as appropriate, you may be asked to enter your email address or other details to help you with your experience.</p>
+        <h3>How we use it</h3>
+        <p>To personalize your experience, to deliver the content and products you are interested in, to send information, and to respond to your questions and requests.</p>
+        <h3>Who receives it</h3>
+        <p>We do not sell, trade, or otherwise transfer to outside parties your personally identifiable information.</p>
+        <h3>Emails from us</h3>
+        <p>To stop getting them, use the unsubscribe link at the bottom, or write to <a href="mailto:support@appsimple.io">support@appsimple.io</a>, and we will remove you from all correspondence.</p>
+        <h3>If data is breached</h3>
+        <p>We will notify you by email within 7 business days.</p>
+        <h3>Deleting or changing your data</h3>
+        <p>Write to <a href="mailto:support@appsimple.io">support@appsimple.io</a>.</p>
+    </div>
+
+    <h2 id="website">This website and our services</h2>
+
+    <div class="policy-section">
+        <h3>Information We Collect</h3>
         <p>When contacting us or engaging our services, as appropriate, you may be asked to enter your name, email address, company information, or other details to help us provide our services to you.</p>
         
-        <h3>Client Data and AI Services</h3>
+        <h4>Client Data and AI Services</h4>
         <p>As an AI services specialist, we may have access to your business data, including:</p>
         <ul style="list-style-type: disc; padding-left: 20px; margin-bottom: 20px;">
             <li style="margin-bottom: 8px;">Business process information</li>
@@ -41,7 +201,7 @@
     </div>
 
     <div class="policy-section">
-        <h2>How We Use Your Information</h2>
+        <h3>How We Use Your Information</h3>
         <p>We may use the information we collect from you when you register, contact us, or use our services in the following ways:</p>
         <ul style="list-style-type: disc; padding-left: 20px; margin-bottom: 20px;">
             <li style="margin-bottom: 8px;">To personalize your experience and to deliver appropriate services and solutions</li>
@@ -51,7 +211,7 @@
             <li style="margin-bottom: 8px;">To fulfill contractual obligations</li>
         </ul>
         
-        <h3>AI-Specific Data Processing</h3>
+        <h4>AI-Specific Data Processing</h4>
         <p>For AI development projects, we may process your data to:</p>
         <ul style="list-style-type: disc; padding-left: 20px; margin-bottom: 20px;">
             <li style="margin-bottom: 8px;">Assess AI feasibility for your specific business case</li>
@@ -63,26 +223,26 @@
     </div>
 
     <div class="policy-section">
-        <h2>Data Security</h2>
+        <h3>Data Security</h3>
         <p>We take reasonable precautions to protect your information. We use commercially appropriate measures to safeguard personal and business data against unauthorized access or disclosure.</p>
         <p>We follow generally accepted industry standards to protect the information submitted to us, both during transmission and once we receive it. However, no method of transmission over the Internet or method of electronic storage is 100% secure, and we cannot guarantee its absolute security.</p>
         <p>For AI development projects, we work with clients to determine appropriate security measures based on the sensitivity of the data involved and the specific project requirements.</p>
     </div>
 
     <div class="policy-section">
-        <h2>Cookies and Tracking</h2>
+        <h3>Cookies and Tracking</h3>
         <p>We use Google Analytics on our website to understand user behavior and improve our site. Google Analytics may use cookies and similar tracking technologies.</p>
         <p>You can choose to have your computer warn you each time a cookie is being sent, or you can choose to turn off all cookies through your browser settings. Since each browser is different, check your browser's Help Menu for the correct way to modify your cookies.</p>
         <p>We honor Do Not Track signals and do not track, plant cookies, or use advertising when a Do Not Track (DNT) browser mechanism is in place.</p>
     </div>
 
     <div class="policy-section">
-        <h2>Third-party Disclosure</h2>
+        <h3>Third-party Disclosure</h3>
         <p>We do not sell, trade, or otherwise transfer to outside parties your Personally Identifiable Information unless we provide users with advance notice. This does not include website hosting partners and other parties who assist us in operating our website, conducting our business, or serving our users, so long as those parties agree to keep this information confidential.</p>
     </div>
 
     <div class="policy-section">
-        <h2>Data Retention</h2>
+        <h3>Data Retention</h3>
         <p>We retain your personal information only for as long as necessary to fulfill the purposes for which we collected it, including for the purposes of satisfying any legal, accounting, or reporting requirements.</p>
         
         <p>For AI development and consulting services, we generally follow these principles:</p>
@@ -96,9 +256,9 @@
     </div>
 
     <div class="policy-section">
-        <h2>Your Data Rights</h2>
+        <h3>Your Data Rights</h3>
         
-        <h3>For All Users</h3>
+        <h4>For All Users</h4>
         <p>You have the right to:</p>
         <ul style="list-style-type: disc; padding-left: 20px; margin-bottom: 20px;">
             <li style="margin-bottom: 8px;">Access the personal information we have about you</li>
@@ -108,7 +268,7 @@
             <li style="margin-bottom: 8px;">Request the transfer of your information</li>
         </ul>
         
-        <h3>For European Economic Area (EEA) Residents (GDPR)</h3>
+        <h4>For European Economic Area (EEA) Residents (GDPR)</h4>
         <p>If you are located in the EEA, you have certain rights under the General Data Protection Regulation (GDPR), including:</p>
         <ul style="list-style-type: disc; padding-left: 20px; margin-bottom: 20px;">
             <li style="margin-bottom: 8px;">Right to be informed about our data collection practices</li>
@@ -121,7 +281,7 @@
             <li style="margin-bottom: 8px;">Rights related to automated decision making and profiling</li>
         </ul>
         
-        <h3>For California Residents (CCPA/CPRA)</h3>
+        <h4>For California Residents (CCPA/CPRA)</h4>
         <p>Under the California Consumer Privacy Act (CCPA) and California Privacy Rights Act (CPRA), California residents have specific rights regarding their personal information:</p>
         <ul style="list-style-type: disc; padding-left: 20px; margin-bottom: 20px;">
             <li style="margin-bottom: 8px;">Right to know what personal information is collected</li>
@@ -136,7 +296,7 @@
     </div>
 
     <div class="policy-section">
-        <h2>AI Assistant</h2>
+        <h3>AI Assistant</h3>
         <p>Our website features an AI-powered assistant that answers questions about AppSimple and Charles Feinn's work. When you use the assistant:</p>
         <ul style="list-style-type: disc; padding-left: 20px; margin-bottom: 20px;">
             <li style="margin-bottom: 8px;">Your questions and the assistant's responses are stored to help us improve the quality and accuracy of the service</li>
@@ -147,23 +307,11 @@
         <p>Please do not include personal or sensitive information in your questions to the assistant.</p>
     </div>
 
-    <div class="policy-section">
-        <h2>Children's Privacy</h2>
-        <p>Our services are not intended for use by children under 13 years of age. We do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe we have collected information from your child, please contact us so we can promptly remove the information.</p>
-    </div>
+    <h2 id="contact">Changes and contact</h2>
 
     <div class="policy-section">
-        <h2>Changes to This Privacy Policy</h2>
-        <p>We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the "Last Updated" date.</p>
-    </div>
-
-    <div class="policy-section">
-        <h2>Contact Us</h2>
-        <p>If you have any questions about this Privacy Policy, please contact us at support@appsimple.io.</p>
-    </div>
-
-    <div class="policy-section">
-        <p>Last Updated: March 31, 2026</p>
+        <p>If this policy changes, we will post the new version on this page with a new date.</p>
+        <p>AppSimple, LLC<br>928 2nd St, New Orleans, LA 70130, USA<br>650-863-6349<br><a href="mailto:support@appsimple.io">support@appsimple.io</a></p>
     </div>
 </div>
 {% endblock %}

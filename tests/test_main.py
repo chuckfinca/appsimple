@@ -1,3 +1,6 @@
+import re
+
+import pytest
 from fastapi.testclient import TestClient
 
 from appsimple_website.main import app  # Import the app from its new location
@@ -19,35 +22,47 @@ def test_read_portfolio():
     assert '<h1 class="page-title">Portfolio</h1>' in response.text
 
 
-def test_mobile_privacy_links_to_dottos_policy():
-    """The generic mobile policy points Dotto users to Dotto's own policy."""
-    response = client.get("/mobile/privacy")
-    assert response.status_code == 200
-    assert 'href="/dotto/privacy"' in response.text
+@pytest.mark.parametrize("address", ["/privacy", "/terms"])
+def test_the_footers_links_lead_to_a_page(address):
+    assert f'href="{address}"' in client.get("/").text
+    assert client.get(address).status_code == 200
 
 
-def test_dotto_privacy_policy():
-    """Dotto's policy loads and names what the app sends and to whom."""
-    response = client.get("/dotto/privacy")
-    assert response.status_code == 200
-    assert "<h1>Dotto Privacy Policy</h1>" in response.text
-    for named in ["OpenRouter", "Anthropic", "30 days", "RevenueCat", "Firebase", "Modal"]:
-        assert named in response.text
-    assert "Delete my data" in response.text
-    assert "support@appsimple.io" in response.text
+def test_one_policy_has_a_part_for_each_thing_we_make():
+    text = client.get("/privacy").text
+    for part in ["dotto", "children", "other-apps", "website", "contact"]:
+        assert f'<h2 id="{part}">' in text
+        assert f'href="#{part}"' in text
 
 
-def test_dotto_privacy_policy_tells_parents_what_they_can_do():
-    response = client.get("/dotto/privacy")
-    for right in ["Review", "Delete", "Refuse further collection"]:
-        assert f"<strong>{right}" in response.text
-    assert "Ask before sending pages" in response.text
+def test_the_policys_links_within_the_page_lead_somewhere():
+    text = client.get("/privacy").text
+    for target in re.findall(r'href="#([^"]+)"', text):
+        assert f'id="{target}"' in text
 
 
-def test_the_policys_first_address_still_leads_to_it():
-    response = client.get("/mobile/odeion/privacy", follow_redirects=False)
+@pytest.mark.parametrize("address, part", [
+    ("/dotto/privacy", "dotto"),
+    ("/mobile/odeion/privacy", "dotto"),
+    ("/mobile/privacy", "other-apps"),
+])
+def test_earlier_policy_addresses_lead_to_their_part(address, part):
+    response = client.get(address, follow_redirects=False)
     assert response.status_code == 301
-    assert response.headers["location"] == "/dotto/privacy"
+    assert response.headers["location"] == f"/privacy#{part}"
+
+
+def test_dottos_part_names_what_the_app_sends_and_to_whom():
+    text = client.get("/privacy").text
+    for named in ["OpenRouter", "Anthropic", "30 days", "RevenueCat", "Firebase", "Modal", "Delete my data"]:
+        assert named in text
+
+
+def test_the_children_part_tells_parents_what_they_can_do():
+    text = client.get("/privacy").text
+    children = text[text.index('id="children"'):text.index('id="other-apps"')]
+    for right in ["Review", "Delete", "Refuse further collection"]:
+        assert f"<strong>{right}" in children
 
 
 def test_unknown_mobile_page_is_not_found():
