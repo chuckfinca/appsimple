@@ -3,7 +3,7 @@ import os
 from pathlib import Path
 
 from fastapi import FastAPI, HTTPException, Request
-from fastapi.responses import FileResponse, HTMLResponse
+from fastapi.responses import FileResponse, HTMLResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 from starlette.middleware.base import BaseHTTPMiddleware
@@ -103,11 +103,15 @@ async def mobile_privacy(request: Request):
     return templates.TemplateResponse("mobile/privacy.html", {"request": request})
 
 
-@app.get("/mobile/odeion/privacy", response_class=HTMLResponse)
-async def odeion_privacy(request: Request):
-    return templates.TemplateResponse(
-        "mobile/odeion/privacy.html", {"request": request}
-    )
+@app.get("/dotto/privacy", response_class=HTMLResponse)
+async def dotto_privacy(request: Request):
+    return templates.TemplateResponse("dotto-privacy.html", {"request": request})
+
+
+# Where the policy was first published: apps and App Store pages may still link to it.
+@app.get("/mobile/odeion/privacy")
+async def dotto_privacy_first_address():
+    return RedirectResponse("/dotto/privacy", status_code=301)
 
 
 # Set to the App Store address once Dotto is on sale; until then the page says it is coming.
