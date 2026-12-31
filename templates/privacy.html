@@ -30,8 +30,8 @@
         <ul>
             <li>Opening, playing and practicing MusicXML files happens on your device. The files are not sent anywhere unless you sign in to sync them.</li>
             <li>We never ask for your name, email address, age or location. If you choose to sign in with Google on Android, Google gives your name, email address and picture to Firebase, where the account is kept.</li>
-            <li>There are no ads. We don't track how you use the app.</li>
-            <li>When you choose <em>Transcribe</em>, the pages you photographed are sent to our server and read by an AI company's model, through a service called OpenRouter. The company is Anthropic. Our server deletes them within 30 days of finishing; Anthropic keeps them for up to 30 days, or longer if they are flagged for misuse. If you report a problem with a transcription, we keep its pages and score for up to 90 days to look into it.</li>
+            <li>There are no ads. We don't track how you use the app. If it crashes or freezes, a report without your ID may come to us.</li>
+            <li>When you choose <em>Transcribe</em>, the pages you photographed are sent to our server and read by an AI company's model, through a service called OpenRouter. The company is Anthropic. Our server deletes them within 30 days of finishing; Anthropic keeps them for up to 30 days, or longer if they are flagged for misuse. If you report a problem with a transcription, we keep its pages and score for up to 90 days to look into it. If you turn on <em>Help improve scanning</em>, we keep the pages you send and their scores for a year.</li>
             <li>We keep a copy of each score made from your pages, so you don't lose it if you delete the app. It stays until you remove the score or delete your data.</li>
             <li>The app has an anonymous ID so that the transcription credit you buy, the copies of your transcribed scores, and sync if you use it, work. You can delete everything we hold from inside the app.</li>
         </ul>
@@ -44,7 +44,7 @@
 
     <div class="policy-section">
         <h3 id="dotto-writing-to-us">Writing to us</h3>
-        <p>If you write to us from the app, the email includes a support code (made from your anonymous ID, so we can find your credit and transcriptions), the app's version, your device's model and its iOS or Android version. If you send us a score from the app, the score file goes with the email. You see all of it before you send, and you decide whether to send it.</p>
+        <p>If you write to us from the app, the email includes a support code (made from your anonymous ID, so we can find your credit and transcriptions), the app's version, your device's model and its iOS or Android version, how sync stands, and a short list of what recently went wrong in the app. If you send us a score from the app, the score file goes with the email. You see all of it before you send, and you decide whether to send it.</p>
     </div>
 
     <div class="policy-section">
@@ -61,6 +61,7 @@
             <li><strong>Who reads them:</strong> our server, hosted by Modal, sends the images, without your anonymous ID, through OpenRouter to an AI company, Anthropic, whose model reads the music. They return the reading to our server, which makes the score and sends it back to the app.</li>
             <li><strong>What our server keeps:</strong> the page images (saved again without photo metadata such as location), the reading, the finished score, and a record of the job: its owner's anonymous ID, the number of pages, how long it took and what it cost; and, if you report a problem, your note and when you reported it.</li>
             <li><strong>How long:</strong> our server deletes each job, with its images and score, within 30 days of the job ending. Your credit history keeps a short record of it (see <em>Buying credit</em>). A job that never finishes is ended after a day and then deleted the same way. If you choose <em>Report a problem</em> on a transcription, we keep that job, its images, its score and any note you wrote for 90 days from the report, so we can find out what went wrong, and then delete it the same way. <em>Delete my data</em> deletes it at once.</li>
+            <li><strong>Help improve scanning (off unless you turn it on):</strong> with this on in <em>Account</em>, we keep each scan you send for a year instead: its pages, our reading and the score. We use them to test and improve how Dotto reads music, which can include people looking at them and training our own software. Turn it off at any time, and the scans we kept are deleted in the ordinary time.</li>
             <li><strong>A copy of the finished score:</strong> apart from the job, our server keeps a copy of each transcribed score (its MusicXML file and name) and your settings for it under your anonymous ID, whether or not you sign in. If you delete the app and install it again on the same device, they come back. The page photos are not part of this copy. If you correct a note, we may compare your copy with our reading, to find what our transcription gets wrong. It stays until you remove the score in the app or choose <em>Delete my data</em>. When you remove one, its file is deleted, and a note of its name and when it was removed is kept.</li>
         </ul>
         <p><strong>What the AI company keeps:</strong> Anthropic keeps the page images and the reading for up to 30 days to check for misuse, then deletes them. If they are flagged as breaking its rules, it may keep them longer. Its terms do not let it train its models on them. It is not sent your anonymous ID, so <em>Delete my data</em> cannot remove its copy sooner.</p>
@@ -92,15 +93,16 @@
 
     <div class="policy-section">
         <h3 id="dotto-crash-reports">Crash reports</h3>
-        <p>The app contains no crash-reporting software of its own. If you have chosen to share analytics with app developers in your device's settings, Apple or Google sends us crash reports, which do not identify you.</p>
+        <p>On iPhone and iPad, if the app crashes or freezes, your device writes a report of where in the app it happened, with the app's version, the device's model and its iOS version. The app sends it to our server without your anonymous ID, and we delete it after 90 days. No other company receives it from us.</p>
+        <p>If you have chosen to share analytics with app developers in your device's settings, Apple or Google sends us crash reports, which do not identify you.</p>
     </div>
 
     <div class="policy-section">
         <h3 id="dotto-who-receives-data">Who receives data</h3>
         <p>Only the services that run the features above, for those features:</p>
         <ul>
-            <li><strong>Google Firebase</strong> (Authentication, App Check, Firestore): the anonymous ID, the name, email address and picture of your Google Account if you sign in with it, your device's IP address and user agent, your credit balance, purchase and transcription records, and the list of scores we keep for you. Google Cloud Storage also serves the piano sounds you download.</li>
-            <li><strong>Modal</strong>: hosts our server, which handles transcription and keeps your copied and synced scores.</li>
+            <li><strong>Google Firebase</strong> (Authentication, App Check, Firestore): the anonymous ID, the name, email address and picture of your Google Account if you sign in with it, your device's IP address and user agent, your credit balance, purchase and transcription records, the scores we keep for you, and crash reports. Google Cloud Storage also serves the piano sounds you download.</li>
+            <li><strong>Modal</strong>: hosts our server, which handles transcription and keeps its page photos and scores until they are deleted.</li>
             <li><strong>OpenRouter, and the AI company that reads pages (Anthropic)</strong>: the page images you send for transcription.</li>
             <li><strong>RevenueCat</strong>: your anonymous ID and your purchases.</li>
             <li><strong>Apple</strong>, on iPhone and iPad: the App Store purchase, Sign in with Apple, App Attest, and piano sounds you download.</li>
@@ -114,6 +116,8 @@
         <ul>
             <li><strong>Page photos, readings and scores of a transcription:</strong> to make the score and let the app fetch it, and to find and fix problems with transcription, which can include us looking at the pages. Deleted within 30 days of the job ending.</li>
             <li><strong>A transcription you report:</strong> to find out what went wrong. Deleted 90 days after the report.</li>
+            <li><strong>Scans sent with <em>Help improve scanning</em> on:</strong> to test and improve how Dotto reads music. Deleted a year after they were sent.</li>
+            <li><strong>Crash reports:</strong> to find and fix what makes the app fail. Deleted after 90 days.</li>
             <li><strong>The anonymous ID, what Google gives when you sign in with it, and the credit, purchase and transcription records:</strong> to honor credit that has been paid for, handle refunds and show the credit history. Kept until you delete your data.</li>
             <li><strong>Synced scores and settings:</strong> to bring them to your other devices. Kept until you remove them or delete your data. The note of a removed score's name and time is kept until you delete your data.</li>
             <li><strong>How many pages an account has sent each day:</strong> to enforce the daily limit. Deleted within about a week of the last page sent.</li>
@@ -133,7 +137,8 @@
         <p><strong>Our legal reasons for using data:</strong></p>
         <ul>
             <li><strong>To provide what you ask for (our contract with you):</strong> the anonymous ID, your sign-in, credit balance, purchases, transcriptions and sync.</li>
-            <li><strong>Our legitimate interests:</strong> keeping the service secure and preventing abuse (IP addresses, App Check, the daily page limit), finding and fixing mistakes in transcriptions, answering support requests, and keeping track of what transcription costs us.</li>
+            <li><strong>Your consent:</strong> keeping your scans longer to improve scanning. You can take it back at any time by turning <em>Help improve scanning</em> off.</li>
+            <li><strong>Our legitimate interests:</strong> keeping the service secure and preventing abuse (IP addresses, App Check, the daily page limit), finding and fixing mistakes in transcriptions and faults in the app, answering support requests, and keeping track of what transcription costs us.</li>
         </ul>
         <p>You don't have to give us any page or score. Without them you can still open and practice scores on your device, but you can't transcribe or sync. We make no automated decisions about you that have legal or similarly significant effects.</p>
         <p><strong>Your rights:</strong> you can ask us for a copy of your data, including in a form you can take to another service, and ask us to correct it, delete it or limit how we use it. You can object to any use that rests on our legitimate interests. A parent can do this for a child. <em>Delete my data</em> in <em>Account</em> deletes it straight away; for anything else, write to <a href="mailto:support@appsimple.io">support@appsimple.io</a> from the app, so that the email carries the support code we need to find your data. It is free, and we will answer within a month.</p>
@@ -163,7 +168,7 @@
             <li>answer requests for support.</li>
         </ul>
         <p>We do not use it to contact anyone, to build a profile or to show advertising. The IP address is used for security, as described under <a href="#dotto-the-anonymous-id">The anonymous ID</a>.</p>
-        <p><strong>What a child can choose to send:</strong> page photos, a note with a problem report, and, after signing in, scores to sync. A copy of each score made from page photos is kept automatically. Please help your child photograph only the music, and leave names out of notes. The services that receive each of these are listed under <a href="#dotto-who-receives-data">Who receives data</a>.</p>
+        <p><strong>What a child can choose to send:</strong> page photos, a note with a problem report, and, after signing in, scores to sync. A copy of each score made from page photos is kept automatically. <em>Help improve scanning</em> is off; please decide for your child whether to turn it on. Please help your child photograph only the music, and leave names out of notes. The services that receive each of these are listed under <a href="#dotto-who-receives-data">Who receives data</a>.</p>
         <p><strong>What a parent can do, at any time:</strong></p>
         <ul>
             <li><strong>Review</strong> what we hold about your child: write to <a href="mailto:support@appsimple.io">support@appsimple.io</a> from the app (<em>Account</em>, then <em>Write to support</em>), so that the email carries the support code we need to find it. The credit history is also in <em>Account</em>.</li>

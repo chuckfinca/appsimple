@@ -64,6 +64,12 @@ def test_dottos_part_covers_android():
         assert named in text
 
 
+def test_the_policy_says_how_long_reports_and_scans_given_to_help_are_kept():
+    text = client.get("/privacy").text
+    assert "Help improve scanning" in text and "Deleted a year after they were sent" in text
+    assert "contains no crash-reporting software" not in text
+
+
 def test_people_without_the_app_can_ask_for_deletion():
     assert 'href="/dotto/delete"' in client.get("/privacy").text
     text = client.get("/dotto/delete").text
