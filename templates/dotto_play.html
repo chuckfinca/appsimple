@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ title }} in Dotto</title>
+    <meta name="robots" content="noindex">
+    <meta property="og:title" content="{{ title }}">
+    <meta property="og:description" content="{{ lesson|capitalize if lesson else 'Hear it, follow it and practice it in Dotto.' }}">
+    <meta property="og:image" content="https://appsimple.io/assets/images/dotto/icon.png">
+    {% if app_store_id %}
+    <meta name="apple-itunes-app" content="app-id={{ app_store_id }}, app-clip-bundle-id=io.appsimple.dotto.Clip, app-clip-display=card">
+    {% endif %}
+    <meta name="theme-color" content="#F3EBDC" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#141414" media="(prefers-color-scheme: dark)">
+    <link rel="icon" type="image/png" href="/assets/images/dotto/icon.png">
+    <link rel="apple-touch-icon" href="/assets/images/dotto/icon.png">
+    <link rel="stylesheet" href="/assets/css/pages/dotto.css">
+</head>
+{# On its own rather than on base.html, as dotto.html: Dotto's look, and no analytics on a page families visit. #}
+<body>
+    <main class="hero">
+        <picture>
+            <source srcset="/assets/images/dotto/logo-dark.svg" media="(prefers-color-scheme: dark)">
+            <img class="logo" src="/assets/images/dotto/logo.svg" alt="Dotto" width="904" height="700">
+        </picture>
+        <h2>{{ title }}</h2>
+        {% if composer %}<p>{{ composer }}</p>{% endif %}
+        {% if lesson %}<p class="tagline">A lesson: {{ lesson }}</p>{% endif %}
+        {% if app_store_id %}<a class="store" href="https://apps.apple.com/app/id{{ app_store_id }}">Get Dotto for iPhone and iPad</a>{% endif %}
+        {% if google_play %}<a class="store" href="{{ google_play }}">Get Dotto for Android</a>{% endif %}
+        {% if not app_store_id and not google_play %}<p class="store-note">Dotto is coming to iPhone and iPad.</p>{% endif %}
+        <p class="store-note">Free to play. <a href="/dotto">What Dotto does</a></p>
+    </main>
+</body>
+</html>

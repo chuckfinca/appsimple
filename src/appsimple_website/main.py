@@ -8,6 +8,8 @@ from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 from starlette.middleware.base import BaseHTTPMiddleware
 
+from appsimple_website import dotto_links
+
 # Configure logging
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
@@ -134,6 +136,34 @@ async def dotto(request: Request):
     return templates.TemplateResponse(
         "dotto.html", {"request": request, "app_store_url": DOTTO_APP_STORE_URL}
     )
+
+
+@app.get("/dotto/play/{piece}", response_class=HTMLResponse)
+async def dotto_play(request: Request, piece: str, measures: str = "", mute: str = "", speed: str = ""):
+    if not dotto_links.PIECE_NAME.fullmatch(piece):
+        raise HTTPException(status_code=404)
+    # A piece newer than this site's list still opens in the app.
+    known = dotto_links.PIECES.get(piece, {})
+    query = f"?{request.url.query}" if request.url.query else ""
+    link = f"https://appsimple.io{dotto_links.LINKS}{piece}{query}"
+    return templates.TemplateResponse("dotto_play.html", {
+        "request": request,
+        "title": known.get("title", "A piano piece"),
+        "composer": known.get("composer"),
+        "lesson": dotto_links.lesson_words(measures, mute, speed),
+        "app_store_id": dotto_links.APP_STORE_ID,
+        "google_play": dotto_links.google_play_address(link) if dotto_links.IS_ON_GOOGLE_PLAY else None,
+    })
+
+
+@app.get("/.well-known/apple-app-site-association", include_in_schema=False)
+async def apple_association():
+    return dotto_links.apple_association()
+
+
+@app.get("/.well-known/assetlinks.json", include_in_schema=False)
+async def android_association():
+    return dotto_links.android_association()
 
 
 @app.get("/explore", response_class=HTMLResponse)
