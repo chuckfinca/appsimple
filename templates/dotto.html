@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Dotto: Learn to read music</title>
-    <meta name="description" content="Photograph your sheet music and hear it play. Follow it on the page, slow it down, and practice one hand at a time. For iPhone and iPad.">
-    <meta property="og:title" content="Dotto: Learn to read music">
-    <meta property="og:description" content="Photograph your sheet music and hear it play.">
+    <title>Dotto: Learn piano from real sheet music</title>
+    <meta name="description" content="Learn to play piano from real sheet music: ours first, then your own. A free course of 100 small steps, and a scanner for your own music. For iPhone and iPad.">
+    <meta property="og:title" content="Dotto: Learn piano from real sheet music">
+    <meta property="og:description" content="Ours first, then your own.">
     <meta property="og:image" content="https://appsimple.io/assets/images/dotto/icon.png">
-    <meta name="theme-color" content="#F3EBDC" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#FCF9F2" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#141414" media="(prefers-color-scheme: dark)">
     <link rel="icon" type="image/png" href="/assets/images/dotto/icon.png">
     <link rel="apple-touch-icon" href="/assets/images/dotto/icon.png">
@@ -22,7 +22,7 @@
             <img class="logo" src="/assets/images/dotto/logo.svg" alt="" width="904" height="700">
         </picture>
         <h1>Dotto</h1>
-        <p class="tagline">Learn to read music.</p>
+        <p class="tagline">Learn to play piano from real sheet music: ours first, then your own.</p>
         {% if app_store_url %}
         <a class="store" href="{{ app_store_url }}">Download on the App Store</a>
         {% else %}
@@ -31,13 +31,79 @@
     </header>
 
     <main>
-        <img class="tablet" src="/assets/images/dotto/ipad-score.webp" width="1800" height="1350"
-             alt="Für Elise on an iPad, two pages side by side, with the notes being played in red.">
+        <div class="stage">
+            <picture>
+                <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="/assets/images/dotto/sprouts-dark-still.webp">
+                <source media="(prefers-reduced-motion: reduce)" srcset="/assets/images/dotto/sprouts-still.webp">
+                <source media="(prefers-color-scheme: dark)" srcset="/assets/images/dotto/sprouts-dark.webp">
+                <img class="scene" src="/assets/images/dotto/sprouts.webp" width="904" height="207" alt="At the end of a tune, notes sprout from the staff like plants while a frog watches.">
+            </picture>
+        </div>
 
         <section class="point pair">
             <div>
-                <h2>Take a photo. Hear it play.</h2>
-                <p>Photograph the music on your piano, and Dotto turns it into a score you can play and practice. A phone photo is enough, even of a busy page.</p>
+                <h2>Just the music. Help when you want it.</h2>
+                <p>Open a piece and you see a page of music, and nothing else. Swipe up to hear it, slow it down, or let it wait for you. Then put the help away and play.</p>
+            </div>
+            <div class="phones">
+                <img class="phone" src="/assets/images/dotto/just-the-music.webp" width="780" height="1695" loading="lazy" alt="A minuet on an iPhone: a full page of music with no controls.">
+                <img class="phone" src="/assets/images/dotto/with-help.webp" width="780" height="1695" loading="lazy" alt="The same page with the controls below it: hear it, set the speed, choose a hand or repeat a part.">
+            </div>
+        </section>
+
+        <section class="point">
+            <div>
+                <h2>Start with three notes</h2>
+                <p>One hundred small steps, each with one new thing, explained just before you need it. Songs you know, and new ones made for Dotto. The whole course is free.</p>
+            </div>
+            <img class="phone" src="/assets/images/dotto/first-note.webp" width="780" height="1695" loading="lazy" alt="The first lesson: middle C on the staff and on the piano.">
+        </section>
+
+        <section class="point">
+            <div>
+                <h2>It waits for you</h2>
+                <p>Play on the screen or at your own piano. Dotto listens, and the music goes on when you play the next note. Nothing rushes you, and nobody keeps score.</p>
+            </div>
+            <img class="phone" src="/assets/images/dotto/waits.webp" width="780" height="1695" loading="lazy" alt="Mary’s Little Lamb on an iPhone, with the next note in red on the staff and on the keys.">
+        </section>
+
+        <section class="endings">
+            <h2>Every tune ends with a surprise</h2>
+            <p>The last note is never quite the last. Play to the end, and see who comes out of it.</p>
+            <div class="scenes">
+            <picture>
+                <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="/assets/images/dotto/laundryDay-dark-still.webp">
+                <source media="(prefers-reduced-motion: reduce)" srcset="/assets/images/dotto/laundryDay-still.webp">
+                <source media="(prefers-color-scheme: dark)" srcset="/assets/images/dotto/laundryDay-dark.webp">
+                <img class="scene" src="/assets/images/dotto/laundryDay.webp" width="904" height="345" loading="lazy" alt="Notes hang on a washing line.">
+            </picture>
+            <picture>
+                <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="/assets/images/dotto/paperBoat-dark-still.webp">
+                <source media="(prefers-reduced-motion: reduce)" srcset="/assets/images/dotto/paperBoat-still.webp">
+                <source media="(prefers-color-scheme: dark)" srcset="/assets/images/dotto/paperBoat-dark.webp">
+                <img class="scene" src="/assets/images/dotto/paperBoat.webp" width="904" height="345" loading="lazy" alt="A snail sails away in a paper boat.">
+            </picture>
+            <picture>
+                <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="/assets/images/dotto/kite-dark-still.webp">
+                <source media="(prefers-reduced-motion: reduce)" srcset="/assets/images/dotto/kite-still.webp">
+                <source media="(prefers-color-scheme: dark)" srcset="/assets/images/dotto/kite-dark.webp">
+                <img class="scene" src="/assets/images/dotto/kite.webp" width="904" height="345" loading="lazy" alt="A cat flies a kite on a treble clef.">
+            </picture>
+            </div>
+        </section>
+
+        <section class="point">
+            <div>
+                <h2>Songs grow with you</h2>
+                <p>First a few notes of a song. Later the left hand, and then the whole song with both. You always see which part you’re at.</p>
+            </div>
+            <img class="phone" src="/assets/images/dotto/path.webp" width="780" height="1695" loading="lazy" alt="The songbook: a path of songs, with a character waiting at the next one.">
+        </section>
+
+        <section class="point pair">
+            <div>
+                <h2>Then play your own</h2>
+                <p>Take a photo of your sheet music, and Dotto turns it into a score you can hear and practice: one hand at a time, slower, or just the hard part. Your first page is free.</p>
             </div>
             <div class="phones">
                 <img class="phone" src="/assets/images/dotto/scan-page.webp" width="780" height="1695" loading="lazy" alt="A printed page of a minuet.">
@@ -45,34 +111,32 @@
             </div>
         </section>
 
-        <section class="point">
-            <div>
-                <h2>Follow the music as it plays</h2>
-                <p>The notes light up as you hear them, on the page and on the keys. Look away and back, and you always know where you are.</p>
-            </div>
-            <img class="phone" src="/assets/images/dotto/keys.webp" width="780" height="1695" loading="lazy"
-                 alt="A minuet on an iPhone, with the keys being played shown on a piano below the music.">
+        <section class="plain">
+            <h2>Free to learn</h2>
+            <p>The course is free, and so are more than 150 pieces, from folk songs to Bach and Debussy. Only scanning your own music costs money.</p>
+            <p>Your first page is free. After that a scan costs at least 50 cents, and a four-page piece about $1.20 to $4.60. You see the estimate before you send it. No subscription, and credit doesn’t expire.</p>
         </section>
 
-        <section class="point">
-            <div>
-                <h2>Practice the hard part</h2>
-                <p>Play one hand and let Dotto play the other. Slow it down. Loop two bars until they’re yours.</p>
-            </div>
-            <img class="phone" src="/assets/images/dotto/loop.webp" width="780" height="1695" loading="lazy"
-                 alt="Two bars of a sonatina marked to repeat, at a slower tempo.">
+        <section class="plain" id="teachers">
+            <h2>For teachers</h2>
+            <p>Your students read real notation from the first tune, so what they learn works on paper too. Choose a piece, a few measures, one hand and a speed, and send it as a link. It opens ready to practice.</p>
+            <p>Do you teach piano? We’d love to hear what would help: <a href="mailto:support@appsimple.io">support@appsimple.io</a>.</p>
         </section>
 
         <section class="plain">
-            <h2>Free to play</h2>
-            <p>Dotto comes with piano pieces from Bach to Debussy. Playing them, and your own MusicXML files, is free and works offline. Turning photos into scores uses credit you buy in the app. No ads, and no account needed.</p>
+            <h2>Made for everyone</h2>
+            <p>Dotto works with VoiceOver and larger text, and you can make the music as big as you like. No ads, no tracking, and no account needed. What the microphone hears stays on your device unless you choose to send it to us.</p>
         </section>
 
         <section class="plain" id="support">
             <h2>Help</h2>
             <details>
                 <summary>What does turning a photo into a score cost?</summary>
-                <p>It depends on how much music is on the page: a simple page uses less credit, a dense one more. If a page can’t be read, it costs nothing. Credit doesn’t expire.</p>
+                <p>Your first page is free. After that it depends on how much music is on the page, and Dotto tells you about how much before you send it. If a page can’t be read, it costs nothing. Credit doesn’t expire.</p>
+            </details>
+            <details>
+                <summary>Do I need a piano?</summary>
+                <p>Not to begin: you can play on the screen. At a real piano, Dotto listens through the microphone. A digital piano can also be connected by USB cable.</p>
             </details>
             <details>
                 <summary>What photographs well?</summary>

@@ -1,9 +1,9 @@
 :root {
     color-scheme: light dark;
-    --paper: #F3EBDC;
+    --paper: #FCF9F2;
     --ink: #141414;
     --ink-secondary: #5C554A;
-    --accent: #B53517;
+    --accent: #B81B23;
     --edge: rgba(20, 20, 20, .14);
 }
 
@@ -12,7 +12,7 @@
         --paper: #141414;
         --ink: #F6F2EA;
         --ink-secondary: #B5AFA3;
-        --accent: #FF7A54;
+        --accent: #FF645B;
         --edge: rgba(246, 242, 234, .2);
     }
 }
@@ -44,6 +44,12 @@ img { display: block; max-width: 100%; height: auto; }
 main { max-width: 68rem; margin: 0 auto; padding: 0 1.5rem; }
 .tablet { width: 100%; border-radius: clamp(.75rem, 2vw, 1.5rem); border: 1px solid var(--edge); }
 
+.stage { max-width: 44rem; margin: 0 auto; }
+.scene { width: 100%; }
+.endings { padding-top: clamp(4rem, 10vw, 7rem); text-align: center; }
+.endings p { color: var(--ink-secondary); }
+.scenes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1.5rem; }
+
 .point {
     display: grid; grid-template-columns: 1fr 1fr; align-items: center;
     gap: clamp(2rem, 6vw, 5rem); padding: clamp(3.5rem, 9vw, 7rem) 0 0;
@@ -55,6 +61,7 @@ main { max-width: 68rem; margin: 0 auto; padding: 0 1.5rem; }
 
 .plain { max-width: 40rem; margin: 0 auto; padding-top: clamp(4rem, 10vw, 7rem); }
 .plain p { color: var(--ink-secondary); }
+.plain p + p { margin-top: .9rem; }
 
 details { border-top: 1px solid var(--edge); }
 details:last-of-type { border-bottom: 1px solid var(--edge); margin-bottom: 1.5rem; }
@@ -72,6 +79,7 @@ footer a { color: var(--ink-secondary); }
 }
 
 @media (max-width: 43.99rem) {
+    .scenes { grid-template-columns: 1fr; }
     .point { grid-template-columns: 1fr; }
     .phone { width: min(78%, 19rem); }
     .phones .phone { width: 100%; border-radius: 1.25rem; }
